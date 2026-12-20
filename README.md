@@ -1,16 +1,23 @@
-## Hi there 👋
+# Greetings, I'm STBowman783 👋
 
-<!--
-**STBowman783/STBowman783** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer who enjoys sci-fi movies
 
-Here are some ideas to get you started:
+**Daily drivers:** HTML & CSS, TypeScript, TypeScript & React, TypeScript & Next.js, Python & SQL, Go & PostgreSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Who am I
+
+- 🌱 Learning Lithuanian and Swedish
+- 🎯 Interested in CSS and Linux
+- 📍 Based in Lisbon, Portugal
+
+### Away from the keyboard
+
+- Loves tabletop RPGs and cycling
+- Will happily debate editor themes
+
+### Things I'm into
+
+- CSS
+- Linux
+
+_Always happy to talk shop._
